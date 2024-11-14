@@ -22,16 +22,16 @@ The AGN torus can reprocess UV/optical photons from AGNs and then emit emissions
 Fortunately, the UV/optical continuum in type 2 AGNs has little contribution from central engine owing to the obscuration of torus. 
 While type 1 AGNs contaminate nearly all electromagnetic spectrum, making it the most difficult case to deal with.
 
-<img src="images/brown14.jpg" alt="Description" style="max-width: 100%; max-height: 18cm">
+<img src="images/brown14.jpg" alt="Sample SEDs" height=500>
 
 *Ultraviolet to mid-infrared SED of sample galaxies. Figure adapted from [Brown et al. (2014)][Brown et al. 2014].*
 
 In AGNs there are mainly three types of methods to estimate SFRs: D4000-based SFRs for type 2 AGNs, SED-based and emission line-based SFRs for both type 1 and type 2 AGNs.
 
-1. The break occurring at $4000\thinspace\text{\AA}$ (D4000) is the strongest discontinuity in the optical spectrum of a galaxy and arises because of the accumulation of a large number of spectral lines in a narrow wavelength region. 
+1. The break occurring at 4000&thinsp;&angst; (D4000) is the strongest discontinuity in the optical spectrum of a galaxy and arises because of the accumulation of a large number of spectral lines in a narrow wavelength region. 
    The main contribution to the opacity comes from ionized metals. 
    In hot stars, the elements are multiply ionized and the opacity decreases, so the D4000 will be small for young stellar populations and large for old, metal-rich galaxies ([Kauffmann et al. 2003]). 
-   Based on relation between specific SFR (SFR over stellar mass $M_*$; $\text{sSFR}\equiv\text{SFR}/M_*$) established for star-forming galaxies, [Brinchmann et al. (2004)][Brinchmann et al. 2004] estimated the SFRs for AGN host galaxies inside Sloan Digital Sky Survey (SDSS; [York et al. 2000]) $3''$-diameter fiber.
+   Based on relation between specific SFR (SFR over stellar mass $M_\ast$; $\text{sSFR}\equiv\text{SFR}/M_\ast$) established for star-forming galaxies, [Brinchmann et al. (2004)][Brinchmann et al. 2004] estimated the SFRs for AGN host galaxies inside Sloan Digital Sky Survey (SDSS; [York et al. 2000]) $3''$-diameter fiber.
 2. Spectral energy distribution (SED) constructed from multi-wavelength observations can provide information on galaxy properties, such as stellar mass, stellar population history, ionization pattern and AGN activity, etc. 
    Fitting the observed broad band photometry data from UV to IR combining different templates (theoretical/empirical, including AGN templates) accounting different physical components is now widely used (e.g., [Conroy 2013] for a review). 
    CIGALE ([Noll et al. 2009]) is one of the most popular SED-fitting code, which can fit the SED from UV to sub-mm and take energy conservation into account, i.e. the energy absorbed by dust in UV/optical is re-emitted in the IR.
@@ -43,7 +43,7 @@ In AGNs there are mainly three types of methods to estimate SFRs: D4000-based SF
    [Silverman et al. (2009)][Silverman et al. 2009] used a mean [O&thinsp;II]/[O&thinsp;III] ratio of type 1 SDSS AGNs with $\log L[\text{O\thinspace{}III}]>41.5\thinspace\text{erg}\thinspace\text{s}^{-1}$, and [Pereira-Santaella et al. (2010)][Pereira-Santaella et al. 2010] used the observed value of [Ne&thinsp;III]/[O&thinsp;IV] at high [O&thinsp;IV] luminosity. 
    Photoionization models (e.g., CLOUDY, [Ferland et al. 2017]; MAPPINGS, [Sutherland & Dopita 2017]) are also efficient tools to study the ionization structure produced either by an AGN or a population of stars. 
    Attempts have been made considering combination of both AGN and starburst as ionizing sources to model the observed line ratios (spatially-resolved case: [Davies et al. 2014a], integrated case: [Thomas et al. 2018]) and hence estimate the AGN contribution.
-4. Recently, [Zhuang et al. (2019)][Zhuang et al. 2019] used a new set of photoionization calculations with realistic AGN spectral energy distributions and input assumptions to constrain the magnitude of [Ne&thinsp;II] and [Ne&thinsp;III] produced by the NLR for a given strength of [Ne&thinsp;V] 14.32 μm. 
+4. Recently, [Zhuang et al. (2019)][Zhuang et al. 2019] used a new set of photoionization calculations with realistic AGN spectral energy distributions and input assumptions to constrain the magnitude of [Ne&thinsp;II] and [Ne&thinsp;III] produced by the NLR for a given strength of [Ne&thinsp;V] 14.32&thinsp;μm. 
    They demonstrated that AGNs emit a relatively restricted range of [Ne&thinsp;II]/[Ne&thinsp;V] and [Ne&thinsp;III]/[Ne&thinsp;V] ratios. 
    Hence, once [Ne&thinsp;V] is measured, the AGN contribution to the low-ionization Ne lines can be estimated, and the SFR can be determined from the strength of [Ne&thinsp;II] and [Ne&thinsp;III]. 
    They updated the calibration of [Ne&thinsp;II] and [Ne&thinsp;III] strength as an SFR indicator, explicitly considering the effects of metallicity, finding very good relations between Ne fractional abundances and the [Ne&thinsp;III]/[Ne&thinsp;II] ratio for different metallicities, ionization parameters, and starburst ages. 

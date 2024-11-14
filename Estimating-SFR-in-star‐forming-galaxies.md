@@ -25,14 +25,14 @@ Finally, the synchrotron emission from galaxies can be calibrated as a SFR indic
 ## 1. Ultraviolet Continuum
 
 + The UV emission of galaxies longward of the Lyman-continuum break directly traces the photospheric emission of young stars and, hence, is one of the most direct tracers of the recent SFR. 
-  As UV flux primarily originates from the photospheres of O- through later-type B-stars ($M_*\ge3M_\odot$), it measures star formation averaged over a $\sim$&NoBreak;100&thinsp;Myr timescale.
+  As UV flux primarily originates from the photospheres of O- through later-type B-stars ($M_\ast\ge3M_\odot$), it measures star formation averaged over a $\sim$&NoBreak;100&thinsp;Myr timescale.
 + The primary disadvantage of the UV is its sensitivity to interstellar dust attenuation and necessary correction is usually required ([Hao et al. 2011]).
 
 ## 2. Optical Emission Lines
 
 + Young, massive stars produce copious amounts of ionising photons that ionise the surrounding gas. 
   Hydrogen recombination cascades produce line emission, including the well-known Balmer series lines of Hα (0.6563&thinsp;μm) and Hβ (0.4861&thinsp;μm), which represent the most traditional SFR indicators ([Kennicutt 1998], [Kennicutt et al. 2009]). 
-  For example, Hα nebular emission arises from the recombination of gas ionized by the most massive O- and early-type B-stars ($M_∗\ge17M_\odot$). 
+  For example, Hα nebular emission arises from the recombination of gas ionized by the most massive O- and early-type B-stars ($M_\ast\ge17M_\odot$). 
   It therefore traces star formation over the lifetimes of these stars, which is on the order of a few million years.
 + From the first principle, the relation between the intensity of a hydrogen recombination line and the ionising photon rate is dictated by quantum mechanics, for a nebula that is optically thick to ionising photons (case B, [Osterbrock & Ferland 2006]).
 + The largest systematic errors affecting Hα-based SFRs are dust attenuation and sensitivity to the population of the upper IMF in regions with low absolute SFRs (e.g., [Cerviño et al. 2002]; [Lee et al. 2009]).
@@ -41,7 +41,7 @@ Finally, the synchrotron emission from galaxies can be calibrated as a SFR indic
 
 Interstellar dust absorbs approximately half of the starlight in the Universe and re-emits it in the IR, so measurements in the IR are essential for deriving a complete inventory of star formation.
 
-![Circus Galaxy IR SED](images/pope19-2.jpg)
+![Circus Galaxy IR SED](images/pope19-2.jpg)  
 *Circus Galaxy infrared spectral energy distribution highlighting key spectral tracers of <span style="color: blue">star formation (blue)</span>, <span style="color: red">black hole accretion (red)</span>, and <span style="color: green">warm molecular gas (green)</span>. Figure taken from [Pope et al. (2019)][Pope et al. 2019].*
 
 ### 3.1. dust spectral features (PAH)
@@ -67,7 +67,7 @@ Interstellar dust absorbs approximately half of the starlight in the Universe an
   What's more, cosmic ray electrons lose energy through inverse Compton scattering off photons from the cosmic microwave background (CMB). 
   This loss of energy scales as $(1+z)^4$ so that non-thermal radio emission from galaxies should become severally suppressed with increasing redshift.
 
-![Model spectrum for an SFG](images/pope19-3.jpg)
+![Model spectrum for an SFG](images/pope19-3.jpg)  
 *A model radio-to-infrared spectrum for a star-forming galaxy, showing that observations at frequencies spanning 2–10&thinsp;GHz provide direct access to free-free emission, whose contribution increases with frequency, and thus with the rest-frame emission from high-$z$ galaxies. Figure taken from [Pope et al. (2019)][Pope et al. 2019].*
 
 ## 5. X-ray emission
